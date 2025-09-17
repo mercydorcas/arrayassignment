@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student-age</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let stdAge = [19,22,19,24,20,25,26,24,25,24]
+    stdAge.sort((a, b) => a - b);
+    console.log(stdAge);
+    let minstdAge = stdAge[0];
+    maxstdAge = stdAge[stdAge.length-1]
+    console.log(minstdAge);
+    console.log(maxstdAge);
+
+    let midstdAge = stdAge[4,5]
+    console.log(midstdAge);
+
+
+    let ttlstdAge = stdAge.reduce((a, b) => a + b, 0);
+    console.log( ttlstdAge);
+     let avgstdAge = ttlstdAge / stdAge.length;
+    console.log( avgstdAge);
+
+    let rngstdAge = (maxstdAge-minstdAge)
+    console.log(rngstdAge);
+
+    let getstdAge = (minstdAge-avgstdAge)
+    console.log(getstdAge);
+
+    let bystdAge = (maxstdAge-avgstdAge)
+    console.log(bystdAge);
+    
+    // lost
+    // let newArr = stdAge
+    // stdAge.slice(0,9)
+    // console.log(newArr);
+    
+    
+    
+    
+
+
+    
+    
+
+
+
+    
+    
+    
+    
+
+    
+
+</script>
+</html>
